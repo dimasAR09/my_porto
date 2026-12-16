@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dimas Arif Rahmansyah — Data Science & AI Developer</title>
+  <meta name="description" content="Portofolio Dimas Arif Rahmansyah — mahasiswa S1 Sains Data (UT) yang membangun aplikasi AI, web interaktif, dan proyek machine learning." />
+  <meta name="theme-color" content="#4f5fc4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#131318" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Dimas AR" />
+  <meta property="og:title" content="Dimas Arif Rahmansyah — Data Science & AI Developer" />
+  <meta property="og:description" content="Portofolio — mahasiswa S1 Sains Data yang membangun aplikasi AI, web interaktif, dan proyek machine learning." />
+  <meta property="og:image" content="assets/dimas-profile.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/dimas-profile.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" href="assets/dimas-profile.jpg" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <!-- Progress bar atas -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top App Bar -->
+  <header class="app-bar" id="appBar">
+    <a class="brand" href="#hero">
+      <span class="brand-mark" aria-hidden="true">DR</span>
+      <span class="brand-name">Dimas<span class="brand-dot">.</span>AR</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#keahlian" class="nav-link">Keahlian</a>
+      <a href="#proyek" class="nav-link">Proyek</a>
+      <a href="#github" class="nav-link">GitHub</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+    <div class="app-bar-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+        <span class="material-symbols-rounded" id="themeIcon">dark_mode</span>
+      </button>
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Buka menu navigasi">
+        <span class="material-symbols-rounded">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Menu navigasi">
+    <nav class="drawer-nav">
+      <a href="#tentang" class="drawer-link">Tentang</a>
+      <a href="#keahlian" class="drawer-link">Keahlian</a>
+      <a href="#proyek" class="drawer-link">Proyek</a>
+      <a href="#github" class="drawer-link">GitHub</a>
+      <a href="#kontak" class="drawer-link">Kontak</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <span class="hero-chip">
+            <span class="status-dot" aria-hidden="true"></span>
+            Terbuka untuk proyek &amp; kolaborasi
+          </span>
+          <h1 class="hero-title">
+            Halo, saya <span class="hero-name">Dimas Arif Rahmansyah</span>
+          </h1>
+          <p class="hero-typing">
+            <span id="typingTarget" aria-live="polite"></span><span class="caret" aria-hidden="true">▍</span>
+          </p>
+          <p class="hero-desc">
+            Mahasiswa <strong>S1 Sains Data, Universitas Terbuka (UT Bogor)</strong> yang membangun
+            aplikasi AI, web interaktif, dan eksperimen machine learning — dari klasifikasi citra
+            hingga analisis sentimen bahasa Indonesia.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyek" class="btn btn-filled">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-tonal">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-reveal>
+          <div class="avatar-card elevation-3">
+            <img src="assets/dimas-profile.jpg" alt="Foto profil Dimas Arif Rahmansyah" width="160" height="160" onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/224380697?v=4'" />
+            <div class="avatar-card-body">
+              <p class="avatar-name">Dimas Arif Rahmansyah</p>
+              <p class="avatar-role">Data Science &amp; AI Developer</p>
+            </div>
+          </div>
+          <div class="float-card float-card-1 elevation-2">
+            <span class="material-symbols-rounded" aria-hidden="true">neurology</span>
+            <div>
+              <strong>Machine Learning</strong>
+              <small>CNN · NLP · scikit-learn</small>
+            </div>
+          </div>
+          <div class="float-card float-card-2 elevation-2">
+            <span class="material-symbols-rounded" aria-hidden="true">code_blocks</span>
+            <div>
+              <strong>Web Development</strong>
+              <small>React · TypeScript · Python</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats container">
+        <div class="stat">
+          <span class="stat-value" data-count="17">0</span>
+          <span class="stat-label">Repositori GitHub</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="4">0</span>
+          <span class="stat-label">Aplikasi Live Online</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="3">0</span>
+          <span class="stat-label">Domain Teknologi</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="2025">0</span>
+          <span class="stat-label">Mulai Aktif Berkarya</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <p class="section-eyebrow">01 — Tentang</p>
+          <h2 class="section-title">Sekilas tentang saya</h2>
+        </div>
+        <div class="about-grid">
+          <article class="card about-card elevation-1 reveal" data-reveal>
+            <p class="about-lead">
+              Saya Dimas Arif Rahmansyah, mahasiswa <strong>S1 Sains Data di Universitas Terbuka,
+              UT Bogor</strong>. Dunia saya berada di persimpangan <em>data</em> dan
+              <em>produk digital</em>: mengubah data menjadi keputusan, dan keputusan menjadi aplikasi
+              yang bisa dipakai orang.
+            </p>
+            <p>
+              Perjalanan saya dimulai dari dunia <strong>Virtual Assistant</strong> — mengelola
+              pekerjaan administratif dan digital untuk klien — lalu berkembang ke pemrograman:
+              membangun web statis, server sederhana, hingga aplikasi AI. Kombinasi ini membuat saya
+              terbiasa bekerja dengan standar profesional sejak awal: rapi, tepat waktu, dan
+              berorientasi hasil.
+            </p>
+            <p>
+              Kini fokus saya adalah <strong>machine learning engineering</strong> dan
+              <strong>web development</strong>: melatih model klasifikasi, membangun antarmuka
+              interaktif, dan men-deploy-nya ke internet supaya bisa diakses siapa saja.
+            </p>
+          </article>
+          <div class="about-side">
+            <article class="card info-card elevation-1 reveal" data-reveal>
+              <h3 class="info-title">Info singkat</h3>
+              <dl class="info-list">
+                <div><dt>Nama</dt><dd>Dimas Arif Rahmansyah</dd></div>
+                <div><dt>Pendidikan</dt><dd>S1 Sains Data — Universitas Terbuka</dd></div>
+                <div><dt>Lokasi</dt><dd>Bogor, Jawa Barat, Indonesia</dd></div>
+                <div><dt>Fokus</dt><dd>Machine Learning · Web Dev · AI Apps</dd></div>
+                <div><dt>Status</dt><dd><span class="badge badge-green">Terbuka untuk kolaborasi</span></dd></div>
+              </dl>
+            </article>
+            <article class="card journey-card elevation-1 reveal" data-reveal>
+              <h3 class="info-title">Titik-titik perjalanan</h3>
+              <ol class="timeline">
+                <li>
+                  <span class="timeline-dot"></span>
+                  <div>
+                    <strong>2025 — Fondasi</strong>
+                    <p>Portofolio Virtual Assistant, web pribadi pertama, dan studi kasus AI education.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline-dot"></span>
+                  <div>
+                    <strong>2026 — Ekspansi</strong>
+                    <p>Bootingcamp Dumbways, aplikasi AI-education, kalkulator, dan aplikasi kopi (JavaScript).</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="timeline-dot"></span>
+                  <div>
+                    <strong>2026 — Pendalaman</strong>
+                    <p>KELANA-AI travel planner, ticketing app, API Python, big data, dan tugas AI interaktif — semuanya live.</p>
+                  </div>
+                </li>
+              </ol>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="section section-alt" id="keahlian">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <p class="section-eyebrow">02 — Keahlian</p>
+          <h2 class="section-title">Perangkat yang saya pakai</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">psychology</span>
+            <h3>Machine Learning</h3>
+            <p>Klasifikasi (KNN, SVM, Decision Tree), CNN untuk citra, dan evaluasi model — dipraktikkan langsung di tugas AI interaktif.</p>
+            <div class="chip-row">
+              <span class="chip">scikit-learn</span><span class="chip">PyTorch</span><span class="chip">HuggingFace</span>
+            </div>
+          </article>
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">chat_bubble</span>
+            <h3>NLP</h3>
+            <p>Analisis sentimen teks informal berbahasa Indonesia: preprocessing, tokenisasi, dan evaluasi model.</p>
+            <div class="chip-row">
+              <span class="chip">IndoBERT</span><span class="chip">Transformers</span><span class="chip">Sentiment</span>
+            </div>
+          </article>
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">terminal</span>
+            <h3>Backend &amp; Data</h3>
+            <p>Python untuk API dan pipeline data, studi big data, hingga utilitas teks.</p>
+            <div class="chip-row">
+              <span class="chip">Python</span><span class="chip">FastAPI-style</span><span class="chip">Big Data</span>
+            </div>
+          </article>
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">devices</span>
+            <h3>Frontend</h3>
+            <p>Antarmuka interaktif dengan React, TypeScript, dan HTML/CSS — dari kalkulator hingga travel planner.</p>
+            <div class="chip-row">
+              <span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span>
+            </div>
+          </article>
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">rocket_launch</span>
+            <h3>Deploy &amp; DevOps</h3>
+            <p>Publikasi aplikasi ke internet via Netlify dan Vercel, dengan Git sebagai kendali versi.</p>
+            <div class="chip-row">
+              <span class="chip">Netlify</span><span class="chip">Vercel</span><span class="chip">Git</span>
+            </div>
+          </article>
+          <article class="card skill-card elevation-1 reveal" data-reveal>
+            <span class="skill-icon material-symbols-rounded" aria-hidden="true">support_agent</span>
+            <h3>Virtual Assistant</h3>
+            <p>Pengalaman profesional sebagai VA: administrasi, riset, dan pengelolaan pekerjaan digital untuk klien.</p>
+            <div class="chip-row">
+              <span class="chip">Administrasi</span><span class="chip">Riset</span><span class="chip">Manajemen</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK UNGGULAN -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <p class="section-eyebrow">03 — Proyek Unggulan</p>
+          <h2 class="section-title">Karya yang bisa Anda kunjungi</h2>
+        </div>
+        <div class="filter-row reveal" data-reveal role="tablist" aria-label="Filter kategori proyek">
+          <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+          <button class="filter-chip" data-filter="ai" role="tab" aria-selected="false">AI &amp; Machine Learning</button>
+          <button class="filter-chip" data-filter="web" role="tab" aria-selected="false">Web App</button>
+          <button class="filter-chip" data-filter="analisis" role="tab" aria-selected="false">Analisis &amp; Data</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"><!-- diisi oleh main.js --></div>
+      </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section class="section section-alt" id="github">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <p class="section-eyebrow">04 — GitHub</p>
+          <h2 class="section-title">Repositori terbaru <span class="live-badge"><span class="status-dot"></span>live</span></h2>
+          <p class="section-sub">Diambil langsung dari GitHub API — daftar ini selalu mengikuti aktivitas terbaru saya.</p>
+        </div>
+        <div class="gh-grid" id="ghGrid">
+          <div class="gh-loading">
+            <div class="spinner"></div>
+            <p>Memuat repositori…</p>
+          </div>
+        </div>
+        <div class="gh-more reveal" data-reveal>
+          <a href="https://github.com/dimasAR09?tab=repositories" target="_blank" rel="noopener" class="btn btn-tonal">
+            Lihat semua di GitHub
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <p class="section-eyebrow">05 — Kontak</p>
+          <h2 class="section-title">Mari bekerja sama</h2>
+        </div>
+        <div class="contact-grid">
+          <article class="card contact-card elevation-2 reveal" data-reveal>
+            <h3>Punya ide, tugas, atau proyek?</h3>
+            <p>Saya terbuka untuk kolaborasi studi, proyek AI, pengembangan web, maupun pekerjaan asisten virtual. Temukan saya di:</p>
+            <div class="contact-actions">
+              <a href="https://www.linkedin.com/in/dimas-arif-rahmansyah-18b3b1218" target="_blank" rel="noopener" class="contact-link linkedin">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/dimasAR09" target="_blank" rel="noopener" class="contact-link github">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.92.58.1.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Dimas Arif Rahmansyah — Dibangun dengan Material Design 3, HTML, CSS, dan JavaScript murni.</p>
+      <a href="#hero" class="footer-top">Kembali ke atas <span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span></a>
+    </div>
+  </footer>
+
+  <!-- Bottom Navigation Bar (mobile) -->
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi bawah">
+    <button class="bottom-nav-item" data-section="hero" aria-label="Beranda">
+      <span class="bottom-nav-pill" aria-hidden="true"></span>
+      <span class="material-symbols-rounded">home</span>
+      <span>Beranda</span>
+    </button>
+    <button class="bottom-nav-item" data-section="tentang" aria-label="Tentang">
+      <span class="bottom-nav-pill" aria-hidden="true"></span>
+      <span class="material-symbols-rounded">person</span>
+      <span>Tentang</span>
+    </button>
+    <button class="bottom-nav-item" data-section="proyek" aria-label="Proyek">
+      <span class="bottom-nav-pill" aria-hidden="true"></span>
+      <span class="material-symbols-rounded">work</span>
+      <span>Proyek</span>
+    </button>
+    <button class="bottom-nav-item" data-section="github" aria-label="GitHub">
+      <span class="bottom-nav-pill" aria-hidden="true"></span>
+      <span class="material-symbols-rounded">code</span>
+      <span>GitHub</span>
+    </button>
+    <button class="bottom-nav-item" data-section="kontak" aria-label="Kontak">
+      <span class="bottom-nav-pill" aria-hidden="true"></span>
+      <span class="material-symbols-rounded">mail</span>
+      <span>Kontak</span>
+    </button>
+  </nav>
+
+  <!-- Section transition overlay -->
+  <div class="section-transition-overlay" id="sectionOverlay" aria-hidden="true"></div>
+
+  <!-- FAB scroll to top -->
+  <button class="fab elevation-3" id="fabTop" aria-label="Kembali ke atas" hidden>
+    <span class="material-symbols-rounded">arrow_upward</span>
+  </button>
+
+  <!-- Snackbar -->
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden></div>
+
+  <!-- Swipe gesture indicator (mobile) -->
+  <div class="swipe-indicator" id="swipeIndicator" aria-hidden="true">
+    <span class="material-symbols-rounded">swipe_right_alt</span>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simpan Foto Profil</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 500px; margin: 60px auto; padding: 24px; text-align: center; }
+  h2 { color: #4f5fc4; }
+  .zone { border: 3px dashed #4f5fc4; border-radius: 16px; padding: 48px 24px; cursor: pointer; transition: background .2s; }
+  .zone:hover, .zone.drag { background: #dee0ff; }
+  input[type=file] { display: none; }
+  img { max-width: 160px; border-radius: 50%; margin: 20px auto; display: block; }
+  .msg { margin-top: 16px; color: #46464f; font-size: .9rem; }
+  .ok { color: #15803d; font-weight: 700; }
+  a.btn { display:inline-block;margin-top:20px;padding:12px 28px;background:#4f5fc4;color:#fff;border-radius:999px;text-decoration:none;font-weight:600; }
+</style>
+</head>
+<body>
+<h2>Simpan Foto Profil</h2>
+<p>Drag & drop foto Anda ke area ini, atau klik untuk memilih file. Foto akan disimpan sebagai <code>dimas-profile.jpg</code> di folder assets.</p>
+<div class="zone" id="zone" onclick="document.getElementById('fi').click()">
+  <div>📸 Drop foto di sini</div>
+  <div style="color:#767680;font-size:.85rem;margin-top:8px">JPG, PNG, WEBP diterima</div>
+  <input type="file" id="fi" accept="image/*">
+</div>
+<img id="preview" src="" alt="" style="display:none">
+<div class="msg" id="msg"></div>
+<script>
+const zone = document.getElementById('zone');
+const fi = document.getElementById('fi');
+const preview = document.getElementById('preview');
+const msg = document.getElementById('msg');
+
+function handleFile(file) {
+  if (!file || !file.type.startsWith('image/')) { msg.textContent = 'Pilih file gambar.'; return; }
+  const reader = new FileReader();
+  reader.onload = e => {
+    preview.src = e.target.result;
+    preview.style.display = 'block';
+    // Create download link
+    const a = document.createElement('a');
+    a.href = e.target.result;
+    a.download = 'dimas-profile.jpg';
+    a.className = 'btn';
+    a.textContent = '⬇ Download sebagai dimas-profile.jpg';
+    msg.innerHTML = '';
+    msg.appendChild(document.createTextNode('✓ Preview foto sudah muncul. '));
+    msg.appendChild(a);
+    msg.innerHTML += '<br><br><span style="color:#46464f;font-size:.85rem">Simpan file tersebut ke folder <code>c:\\portofolio_Dimas\\assets\\</code> dengan nama <code>dimas-profile.jpg</code>.</span>';
+  };
+  reader.readAsDataURL(file);
+}
+
+fi.addEventListener('change', e => handleFile(e.target.files[0]));
+zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag'); });
+zone.addEventListener('dragleave', () => zone.classList.remove('drag'));
+zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('drag'); handleFile(e.dataTransfer.files[0]); });
+</script>
+</body>
+</html>
